@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidden India – Discover the Unexplored</title>
+  <meta name="description" content="Discover lesser-known places in India: hidden valleys, quiet beaches, forgotten forts and living cultures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">Hidden<span>India</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#explore">Explore</a>
+      <a href="#how">Why Hidden</a>
+      <a href="#tips">Travel Tips</a>
+      <a href="#favorites">Saved <b id="favCount">0</b></a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="sun"></div>
+      <svg class="layer l1" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0,224 L120,150 L240,210 L380,90 L520,200 L640,130 L780,220 L920,100 L1060,210 L1200,140 L1340,220 L1440,170 L1440,320 L0,320Z"/></svg>
+      <svg class="layer l2" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0,250 L160,190 L300,245 L450,160 L600,240 L760,170 L900,250 L1050,180 L1200,245 L1340,190 L1440,240 L1440,320 L0,320Z"/></svg>
+      <svg class="layer l3" viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M0,290 C240,240 420,300 700,265 C980,230 1200,300 1440,260 L1440,320 L0,320Z"/></svg>
+      <span class="bird b1">〰</span><span class="bird b2">〰</span><span class="bird b3">〰</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">✦ Beyond the Golden Triangle</p>
+      <h1>Find the India <br /><em>nobody told you about</em></h1>
+      <p class="sub">Floating islands, living root bridges, forgotten forts and silent beaches. Hand-picked hidden places for the curious traveller.</p>
+      <div class="hero-cta">
+        <a href="#explore" class="btn primary">Start Exploring</a>
+        <button class="btn ghost" id="surpriseBtn">🎲 Surprise Me</button>
+      </div>
+      <div class="stats">
+        <div><b data-count="12">0</b><span>Hidden Places</span></div>
+        <div><b data-count="9">0</b><span>States</span></div>
+        <div><b data-count="72">0</b><span>Photo Spots</span></div>
+      </div>
+    </div>
+    <a href="#explore" class="scroll-hint" aria-label="Scroll down">⌄</a>
+  </section>
+
+  <!-- EXPLORE -->
+  <section class="section" id="explore">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">Destinations</p>
+        <h2>Pick your kind of <em>escape</em></h2>
+        <p>Filter by region, mood or season, or just search for a place.</p>
+      </div>
+
+      <div class="controls reveal">
+        <div class="search">
+          <span>🔍</span>
+          <input id="search" type="search" placeholder="Search a place, state or vibe…" />
+        </div>
+        <div class="chips" id="typeChips"></div>
+        <div class="selects">
+          <label>Region
+            <select id="regionSel"></select>
+          </label>
+          <label>Best season
+            <select id="seasonSel"></select>
+          </label>
+          <label>Sort
+            <select id="sortSel">
+              <option value="default">Featured</option>
+              <option value="name">Name A–Z</option>
+              <option value="budget">Budget: low to high</option>
+              <option value="days">Trip length</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount"></p>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>
+        <div>🧭</div>
+        <h3>No hidden gems match that… yet</h3>
+        <p>Try clearing some filters.</p>
+        <button class="btn primary" id="resetBtn">Reset filters</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY HIDDEN -->
+  <section class="section alt" id="how">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">The Philosophy</p>
+        <h2>Why go <em>off the map?</em></h2>
+      </div>
+      <div class="features">
+        <div class="feature reveal"><span>🌿</span><h3>Fewer crowds</h3><p>Wake up to a valley that is only yours, not a queue of selfie sticks.</p></div>
+        <div class="feature reveal"><span>🤝</span><h3>Local-first</h3><p>Homestays and village guides keep your money in the community.</p></div>
+        <div class="feature reveal"><span>📸</span><h3>Untouched views</h3><p>Fresh landscapes and stories nobody on your feed has posted.</p></div>
+        <div class="feature reveal"><span>♻️</span><h3>Gentle on nature</h3><p>Small-scale travel that protects fragile places for the next traveller.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAVORITES -->
+  <section class="section" id="favorites">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">Your list</p>
+        <h2>Saved <em>places</em></h2>
+        <p>Tap the ♡ on any card to build your dream itinerary. It is saved in your browser.</p>
+      </div>
+      <div class="grid small" id="favGrid"></div>
+      <p class="muted center" id="favEmpty">Nothing saved yet. Go find something beautiful ✨</p>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="section alt" id="tips">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow dark">Before you go</p>
+        <h2>Smart <em>travel tips</em></h2>
+      </div>
+      <div class="accordion" id="accordion"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container reveal">
+      <h2>The best trips begin where the map gets quiet.</h2>
+      <p>Join the list of travellers who choose the road less taken.</p>
+      <form class="news" id="newsForm">
+        <input type="email" id="email" placeholder="Your email for monthly hidden gems" required />
+        <button class="btn primary" type="submit">Subscribe</button>
+      </form>
+      <p class="thanks" id="thanks" hidden>🎉 Thank you! A hidden gem is on its way.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="#home" class="logo">Hidden<span>India</span></a>
+      <p>Made with ♥ for explorers. Always check local conditions, permits and weather before you travel.</p>
+      <p class="tiny">© <span id="year"></span> Hidden India</p>
+    </div>
+  </footer>
+
+  <!-- DETAIL MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="close" id="closeModal" aria-label="Close">✕</button>
+      <div class="modal-art" id="modalArt"></div>
+      <div class="modal-body">
+        <p class="loc" id="mLoc"></p>
+        <h2 id="mName"></h2>
+        <p class="tag" id="mTag"></p>
+        <div class="facts" id="mFacts"></div>
+        <p id="mDesc" class="desc"></p>
+        <h4>✨ Highlights</h4>
+        <ul class="list" id="mHigh"></ul>
+        <h4>🎒 Insider tips</h4>
+        <ul class="list" id="mTips"></ul>
+        <h4>📷 Photo gallery</h4>
+        <div class="gallery" id="mGallery"></div>
+        <div class="modal-actions">
+          <button class="btn primary" id="mFav"></button>
+          <button class="btn ghost dark" id="mShare">🔗 Share</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure id="lbFig"></figure>
+    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
